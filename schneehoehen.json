@@ -4,14 +4,14 @@
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "70 cm",
     "Schneeh\u00f6he (Talstation)": "10 cm",
-    "Neuschneemenge": "0 cm",
+    "Neuschneemenge": "k.A.",
     "Schneezustand": "griffig",
-    "Letzter Schneefall": "11.12.2026"
+    "Letzter Schneefall": "15.12.2026"
   },
   "adelboden-lenk": {
     "url": "https://www.schneehoehen.de/skigebiete/schneebericht/adelboden-lenk",
     "date": "2026-12-16",
-    "Schneeh\u00f6he (Bergstation)": "81 cm",
+    "Schneeh\u00f6he (Bergstation)": "75 cm",
     "Schneeh\u00f6he (Talstation)": "0 cm",
     "Neuschneemenge": "0 cm",
     "Schneezustand": "Pulverschnee",
@@ -22,7 +22,7 @@
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "160 cm",
     "Schneeh\u00f6he (Talstation)": "60 cm",
-    "Neuschneemenge": "5 cm",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "Pulverschnee",
     "Letzter Schneefall": "14.12.2026"
   },
@@ -40,7 +40,7 @@
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "300 cm",
     "Schneeh\u00f6he (Talstation)": "32 cm",
-    "Neuschneemenge": "k.A.",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "Neuschnee",
     "Letzter Schneefall": "14.12.2026"
   },
@@ -48,16 +48,16 @@
     "url": "https://www.schneehoehen.de/skigebiete/schneebericht/courchevel",
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "100 cm",
-    "Schneeh\u00f6he (Talstation)": "53 cm",
-    "Neuschneemenge": "k.A.",
+    "Schneeh\u00f6he (Talstation)": "50 cm",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "k.A.",
     "Letzter Schneefall": "14.12.2026"
   },
   "engadin-st-moritz": {
     "url": "https://www.schneehoehen.de/skigebiete/schneebericht/engadin-st-moritz",
     "date": "2026-12-16",
-    "Schneeh\u00f6he (Bergstation)": "37 cm",
-    "Schneeh\u00f6he (Talstation)": "14 cm",
+    "Schneeh\u00f6he (Bergstation)": "35 cm",
+    "Schneeh\u00f6he (Talstation)": "12 cm",
     "Neuschneemenge": "0 cm",
     "Schneezustand": "Pulverschnee",
     "Letzter Schneefall": "11.12.2026"
@@ -67,7 +67,7 @@
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "42 cm",
     "Schneeh\u00f6he (Talstation)": "14 cm",
-    "Neuschneemenge": "k.A.",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "Pulverschnee",
     "Letzter Schneefall": "14.12.2026"
   },
@@ -92,9 +92,9 @@
   "gurgl": {
     "url": "https://www.schneehoehen.de/skigebiete/schneebericht/gurgl",
     "date": "2026-12-16",
-    "Schneeh\u00f6he (Bergstation)": "147 cm",
-    "Schneeh\u00f6he (Talstation)": "94 cm",
-    "Neuschneemenge": "10 cm",
+    "Schneeh\u00f6he (Bergstation)": "120 cm",
+    "Schneeh\u00f6he (Talstation)": "56 cm",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "Pulverschnee",
     "Letzter Schneefall": "14.12.2026"
   },
@@ -103,7 +103,7 @@
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "110 cm",
     "Schneeh\u00f6he (Talstation)": "30 cm",
-    "Neuschneemenge": "18 cm",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "Pulverschnee",
     "Letzter Schneefall": "14.12.2026"
   },
@@ -112,7 +112,7 @@
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "60 cm",
     "Schneeh\u00f6he (Talstation)": "30 cm",
-    "Neuschneemenge": "k.A.",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "griffig",
     "Letzter Schneefall": "14.12.2026"
   },
@@ -121,7 +121,7 @@
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "190 cm",
     "Schneeh\u00f6he (Talstation)": "67 cm",
-    "Neuschneemenge": "k.A.",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "griffig",
     "Letzter Schneefall": "14.12.2026"
   },
@@ -129,18 +129,18 @@
     "url": "https://www.schneehoehen.de/skigebiete/schneebericht/le-grand-massif",
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "205 cm",
-    "Schneeh\u00f6he (Talstation)": "50 cm",
-    "Neuschneemenge": "k.A.",
+    "Schneeh\u00f6he (Talstation)": "45 cm",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "hart",
     "Letzter Schneefall": "14.12.2026"
   },
   "lech-zuers": {
     "url": "https://www.schneehoehen.de/skigebiete/schneebericht/lech-zuers",
     "date": "2026-12-16",
-    "Schneeh\u00f6he (Bergstation)": "160 cm",
-    "Schneeh\u00f6he (Talstation)": "60 cm",
-    "Neuschneemenge": "5 cm",
-    "Schneezustand": "Neuschnee",
+    "Schneeh\u00f6he (Bergstation)": "150 cm",
+    "Schneeh\u00f6he (Talstation)": "55 cm",
+    "Neuschneemenge": "0 cm",
+    "Schneezustand": "Pulverschnee",
     "Letzter Schneefall": "14.12.2026"
   },
   "les-arcs": {
@@ -148,17 +148,17 @@
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "90 cm",
     "Schneeh\u00f6he (Talstation)": "30 cm",
-    "Neuschneemenge": "k.A.",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "Neuschnee",
     "Letzter Schneefall": "14.12.2026"
   },
   "les-contamines-montjoie": {
     "url": "https://www.schneehoehen.de/skigebiete/schneebericht/les-contamines-montjoie",
     "date": "2026-12-16",
-    "Schneeh\u00f6he (Bergstation)": "115 cm",
-    "Schneeh\u00f6he (Talstation)": "29 cm",
-    "Neuschneemenge": "6 cm",
-    "Schneezustand": "Neuschnee",
+    "Schneeh\u00f6he (Bergstation)": "105 cm",
+    "Schneeh\u00f6he (Talstation)": "27 cm",
+    "Neuschneemenge": "0 cm",
+    "Schneezustand": "Nassschnee",
     "Letzter Schneefall": "14.12.2026"
   },
   "les-trois-vallees": {
@@ -166,7 +166,7 @@
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "150 cm",
     "Schneeh\u00f6he (Talstation)": "10 cm",
-    "Neuschneemenge": "k.A.",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "griffig",
     "Letzter Schneefall": "14.12.2026"
   },
@@ -174,7 +174,7 @@
     "url": "https://www.schneehoehen.de/skigebiete/schneebericht/livigno",
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "36 cm",
-    "Schneeh\u00f6he (Talstation)": "31 cm",
+    "Schneeh\u00f6he (Talstation)": "29 cm",
     "Neuschneemenge": "0 cm",
     "Schneezustand": "k.A.",
     "Letzter Schneefall": "12.12.2026"
@@ -182,18 +182,18 @@
   "nauders-bergkastel": {
     "url": "https://www.schneehoehen.de/skigebiete/schneebericht/nauders-bergkastel",
     "date": "2026-12-16",
-    "Schneeh\u00f6he (Bergstation)": "105 cm",
-    "Schneeh\u00f6he (Talstation)": "45 cm",
-    "Neuschneemenge": "15 cm",
+    "Schneeh\u00f6he (Bergstation)": "100 cm",
+    "Schneeh\u00f6he (Talstation)": "40 cm",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "Pulverschnee",
     "Letzter Schneefall": "14.12.2026"
   },
   "oetztal-arena-soelden": {
     "url": "https://www.schneehoehen.de/skigebiete/schneebericht/oetztal-arena-soelden",
     "date": "2026-12-16",
-    "Schneeh\u00f6he (Bergstation)": "127 cm",
+    "Schneeh\u00f6he (Bergstation)": "121 cm",
     "Schneeh\u00f6he (Talstation)": "20 cm",
-    "Neuschneemenge": "15 cm",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "Pulverschnee",
     "Letzter Schneefall": "14.12.2026"
   },
@@ -227,7 +227,7 @@
   "scuol-motta-naluns": {
     "url": "https://www.schneehoehen.de/skigebiete/schneebericht/scuol-motta-naluns",
     "date": "2026-12-16",
-    "Schneeh\u00f6he (Bergstation)": "62 cm",
+    "Schneeh\u00f6he (Bergstation)": "58 cm",
     "Schneeh\u00f6he (Talstation)": "12 cm",
     "Neuschneemenge": "0 cm",
     "Schneezustand": "Pulverschnee",
@@ -238,7 +238,7 @@
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "115 cm",
     "Schneeh\u00f6he (Talstation)": "10 cm",
-    "Neuschneemenge": "k.A.",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "Neuschnee",
     "Letzter Schneefall": "14.12.2026"
   },
@@ -247,9 +247,9 @@
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "70 cm",
     "Schneeh\u00f6he (Talstation)": "60 cm",
-    "Neuschneemenge": "10 cm",
+    "Neuschneemenge": "k.A.",
     "Schneezustand": "griffig",
-    "Letzter Schneefall": "14.12.2026"
+    "Letzter Schneefall": "15.12.2026"
   },
   "soerenberg": {
     "url": "https://www.schneehoehen.de/skigebiete/schneebericht/soerenberg",
@@ -266,7 +266,7 @@
     "Schneeh\u00f6he (Bergstation)": "115 cm",
     "Schneeh\u00f6he (Talstation)": "50 cm",
     "Neuschneemenge": "20 cm",
-    "Schneezustand": "Neuschnee",
+    "Schneezustand": "griffig",
     "Letzter Schneefall": "15.12.2026"
   },
   "sulden-am-ortler-ortler-skiarena": {
@@ -292,7 +292,7 @@
     "date": "2026-12-16",
     "Schneeh\u00f6he (Bergstation)": "150 cm",
     "Schneeh\u00f6he (Talstation)": "80 cm",
-    "Neuschneemenge": "4 cm",
+    "Neuschneemenge": "0 cm",
     "Schneezustand": "hart",
     "Letzter Schneefall": "14.12.2026"
   },
